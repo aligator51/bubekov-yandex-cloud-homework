@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+*.pem
+*.key
+*.pub
+**/.ssh/
+crash.log
+crash.*.log
+# .terraform.lock.hcl MUST be tracked.
